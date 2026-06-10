@@ -1,0 +1,3 @@
+drivers/bluetooth/btusb.ko
+drivers/bluetooth/btintel.ko
+drivers/bluetooth/btrtl.ko

@@ -1,0 +1,1 @@
+cmd_drivers/bluetooth/btusb.ko := aarch64-phytec-linux-ld -r  -EL  -maarch64elf  --build-id  -T ./scripts/module-common.lds -T ./arch/arm64/kernel/module.lds -o drivers/bluetooth/btusb.ko drivers/bluetooth/btusb.o drivers/bluetooth/btusb.mod.o;  true

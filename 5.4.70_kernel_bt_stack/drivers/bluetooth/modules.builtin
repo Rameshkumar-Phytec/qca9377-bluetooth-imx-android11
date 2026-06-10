@@ -1,0 +1,5 @@
+drivers/bluetooth/hci_vhci.ko
+drivers/bluetooth/hci_uart.ko
+drivers/bluetooth/btbcm.ko
+drivers/bluetooth/btqca.ko
+drivers/bluetooth/virtio_bt.ko

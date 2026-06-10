@@ -1,0 +1,1 @@
+cmd_drivers/bluetooth/btintel.ko := aarch64-phytec-linux-ld -r  -EL  -maarch64elf  --build-id  -T ./scripts/module-common.lds -T ./arch/arm64/kernel/module.lds -o drivers/bluetooth/btintel.ko drivers/bluetooth/btintel.o drivers/bluetooth/btintel.mod.o;  true

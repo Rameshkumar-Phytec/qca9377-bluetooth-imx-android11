@@ -1,0 +1,1 @@
+cmd_drivers/bluetooth/btrtl.ko := aarch64-phytec-linux-ld -r  -EL  -maarch64elf  --build-id  -T ./scripts/module-common.lds -T ./arch/arm64/kernel/module.lds -o drivers/bluetooth/btrtl.ko drivers/bluetooth/btrtl.o drivers/bluetooth/btrtl.mod.o;  true
